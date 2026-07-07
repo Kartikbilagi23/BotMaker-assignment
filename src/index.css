@@ -4,6 +4,17 @@
 li{
   list-style-type: none;
 }
+
+.mb-bottom{
+  margin: 0 0 44px;
+}
+
+.span{
+  font-size: 12px;
+  font-weight: 500;
+  padding: 0 5px;
+}
+
 :root {
   --text: #6b6375;
   --text-h: #08060d;
@@ -23,8 +34,8 @@ li{
 
   font: 18px/145% var(--sans);
   letter-spacing: 0.18px;
-  color-scheme: light dark;
-  color: var(--text);
+  /* color-scheme: light dark;
+  color: var(--text); */
   background: var(--bg);
   font-synthesis: none;
   text-rendering: optimizeLegibility;
@@ -70,25 +81,23 @@ li{
 body {
   margin: 0;
 }
+.michroma-regular {
+  font-family: "Michroma", sans-serif;
+  font-weight:bolder;
+  /* font-size: 58px; */
+}
 
-h1,
-h2 {
+
+/* h2 {
   font-family: var(--heading);
-  font-weight: 500;
   color: var(--text-h);
-}
+} */
 
-h1 {
-  font-size: 56px;
-  letter-spacing: -1.68px;
-  margin: 32px 0;
-  @media (max-width: 1024px) {
-    font-size: 36px;
-    margin: 20px 0;
-  }
+.heading {
+  color: white;
+  text-align: left;
 }
 h2 {
-  font-size: 24px;
   line-height: 118%;
   letter-spacing: -0.24px;
   margin: 0 0 8px;
