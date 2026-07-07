@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 200" width="100%" height="100%">
+  <!-- Style for the lines -->
+  <style>
+    .line-white { stroke: #ffffff; stroke-width: 1.5; fill: none; stroke-linecap: round; stroke-linejoin: round; opacity: 0.8; }
+    .line-dash { stroke: #ffffff; stroke-width: 1.5; fill: none; stroke-dasharray: 4 4; opacity: 0.5; }
+    .accent { stroke: #ffffff; stroke-width: 2; fill: none; }
+  </style>
+
+  <!-- Central Hub (The BotLeague Logo Element) -->
+  <g transform="translate(170, 70)">
+    <circle cx="0" cy="0" r="22" class="accent" />
+    <circle cx="0" cy="0" r="26" class="line-dash" />
+    <!-- Stylized 'A' / Robot Core -->
+    <path d="M -8,10 L -2,-10 L 2,-10 L 8,10 M -6,4 L 6,4 M -3,-4 L 3,-4" class="line-white" />
+    <circle cx="0" cy="-4" r="2" fill="#ffffff" />
+  </g>
+
+  <!-- Top Left: Digital Identity / Profile ID -->
+  <g transform="translate(30, 20)">
+    <rect x="0" y="0" width="30" height="40" rx="4" class="line-white" />
+    <circle cx="15" cy="12" r="5" class="line-white" />
+    <line x1="6" y1="24" x2="24" y2="24" class="line-white" />
+    <line x1="6" y1="30" x2="18" y2="30" class="line-white" />
+    <!-- Small details -->
+    <circle cx="24" cy="6" r="1.5" fill="#ffffff" />
+  </g>
+
+  <!-- Top Right: Gears / Engineering -->
+  <g transform="translate(165, 15)">
+    <!-- Gear 1 -->
+    <circle cx="15" cy="15" r="10" class="line-white" />
+    <circle cx="15" cy="15" r="4" class="line-white" />
+    <path d="M15,2 L15,5 M15,25 L15,28 M2,15 L5,15 M25,15 L28,15 M6,6 L8,8 M22,22 L24,24 M6,24 L8,22 M22,6 L24,8" class="line-white" />
+    <!-- Gear 2 (Smaller, Interlocking) -->
+    <circle cx="35" cy="25" r="7" class="line-white" />
+    <path d="M35,15 L35,17 M35,33 L35,35 M25,25 L27,25 M43,25 L45,25" class="line-white" />
+  </g>
+
+  <!-- Bottom Left: Career Pathway / Briefcase -->
+  <g transform="translate(30, 130)">
+    <rect x="0" y="10" width="40" height="28" rx="3" class="line-white" />
+    <path d="M13,10 L13,5 A 3,3 0 0,1 16,2 L24,2 A 3,3 0 0,1 27,5 L27,10" class="line-white" />
+    <circle cx="20" cy="24" r="3" class="line-white" />
+    <line x1="0" y1="20" x2="40" y2="20" class="line-white" />
+  </g>
+
+  <!-- Bottom Right: Circuit / Network Gear -->
+  <g transform="translate(160, 125)">
+    <circle cx="20" cy="20" r="14" class="line-white" stroke-dasharray="6 3" />
+    <circle cx="20" cy="20" r="8" class="line-white" />
+    <!-- Microchip nodes inside -->
+    <path d="M17,20 L23,20 M20,17 L20,23" class="line-white" />
+    <circle cx="20" cy="14" r="1.5" fill="#ffffff" />
+    <circle cx="20" cy="26" r="1.5" fill="#ffffff" />
+    <circle cx="14" cy="20" r="1.5" fill="#ffffff" />
+    <circle cx="26" cy="20" r="1.5" fill="#ffffff" />
+  </g>
+
+  <!-- Connecting Network Lines -->
+  <!-- Center to Top Left -->
+  <path d="M 144,70 L 90,70 L 90,40 L 65,40" class="line-white" />
+  <circle cx="90" cy="70" r="2.5" fill="#ffffff" />
+
+  <!-- Center to Bottom Left -->
+  <path d="M 144,75 L 80,75 L 80,145 L 75,145" class="line-white" />
+  <circle cx="80" cy="75" r="2.5" fill="#ffffff" />
+  
+  <!-- Center to Top Right -->
+  <path d="M 170,44 L 170,35" class="line-white" />
+  
+  <!-- Center to Bottom Right -->
+  <path d="M 170,96 L 170,115 L 160,115" class="line-white" />
+  <path d="M 180,95 L 180,120" class="line-dash" />
+
+  <!-- Background Decorative Tech Lines & Data Nodes -->
+  <line x1="110" y1="50" x2="130" y2="50" class="line-dash" />
+  <circle cx="110" cy="50" r="1.5" fill="#ffffff" />
+  
+  <path d="M 135,110 L 110,110 L 110,130" class="line-white" opacity="0.4" />
+  <circle cx="110" cy="130" r="2" fill="#ffffff" opacity="0.6" />
+</svg>
